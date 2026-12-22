@@ -1,0 +1,26 @@
+{
+  "name": "clipboard-guard",
+  "version": "1.0.0",
+  "description": "The address changed when you pasted it. Free CLI + AI agent skill that catches clipboard-hijack crypto scams — compares copied vs pasted wallet addresses character by character and validates BTC/ETH/SOL/LTC/DOGE/XRP checksums. Offline, never asks for seed phrases. More free scam checks: https://domainlaurel.com",
+  "main": "bin/clipboard-guard.js",
+  "bin": {
+    "clipboard-guard": "bin/clipboard-guard.js"
+  },
+  "scripts": {
+    "test": "node --test test/check.test.js"
+  },
+  "keywords": [
+    "bitcoin",
+    "crypto",
+    "clipboard-hijack",
+    "scam-prevention",
+    "wallet-security",
+    "agent-skill"
+  ],
+  "author": "Roy Thompson, The R Thompson Group Inc",
+  "license": "MIT",
+  "homepage": "https://domainlaurel.com",
+  "engines": {
+    "node": ">=18"
+  }
+}
